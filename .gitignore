@@ -1,0 +1,9 @@
+/vendor/
+.env
+/storage/logs/*
+!/storage/logs/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep
+.phpunit.cache/
+.phpunit.result.cache
+!/public/uploads/demo/
